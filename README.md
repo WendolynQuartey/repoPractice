@@ -1,1 +1,1 @@
-HI! My name is Wendolyn Quartey but you can call me Wendy.
+HI! I wanted to tell you something different so I fixed it
